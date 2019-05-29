@@ -1,4 +1,4 @@
-You can add a new fluorophore in 2 easy steps:
+You can add a new filter in 2 easy steps:
 
 ##### (1) Add the filter's transmission spectrum
 
@@ -19,7 +19,7 @@ Update the `data/filters.tsv` table by adding one line. The table contains 7 tab
 	- `EX` for excitation filters,
 	- `DM` for dichroic mirrors,
 	- `EM` for emission filters,
-* `name` is the fluorophore name,
+* `name` is the filter name,
 * `producer` is the filter brand,
 * `mid` is the wavelength at the transmission window midpoint,
 * `width` is the width (in nm) of the transmission window (set this to `none` for dichroic mirrors),

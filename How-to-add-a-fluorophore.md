@@ -1,8 +1,8 @@
 You can add a new fluorophore in 2 easy steps:
 
-##### (1) Add the fluorophore's excitation/emission spectra
+##### (1) Add the fluorophore excitation/emission spectra
 
-Add the excitation and emission spectra to the `data/fluorophore-spectra` folder as  tabulation-separated files (`.tsv`). The file name should be the fluorophore name followed by `_ex` or `_em`, respectively for excitation and emission spectra. For example, when adding the fluorophore `GFP`, two files should be added: `GFP_ex.tsv` and `GFP_em.tsv`.
+Add the excitation and emission spectra to the `data/fluorophore-spectra` folder as tabulation-separated files (`.tsv`). The file name should be the fluorophore name followed by `_ex` or `_em`, respectively for excitation and emission spectra. For example, when adding the fluorophore `GFP`, two files should be added: `GFP_ex.tsv` and `GFP_em.tsv`.
 
 Each file should contain two columns (with a header line):
 
